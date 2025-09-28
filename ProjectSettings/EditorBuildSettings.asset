@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/Cutscene.unity
+    guid: d12ac9e40a5d33e46a465c386e712ddb
+  - enabled: 1
+    path: Assets/Scenes/Title.unity
+    guid: 3883f09345cbf4306a9f171d6a0e4bd1
+  - enabled: 1
+    path: Assets/Scenes/Game_Declan.unity
+    guid: ef0a988e85ca8479583242d466b112bc
+  - enabled: 1
+    path: Assets/Scenes/End.unity
+    guid: 02b5c8b7dde14436ea071206601eea42
+  m_configObjects:
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
+  m_UseUCBPForAssetBundles: 0
